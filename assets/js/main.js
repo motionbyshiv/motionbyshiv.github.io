@@ -186,6 +186,7 @@
     '<li><a href="' + root + 'faq/">FAQs</a></li>' +
     '<li><a href="' + root + 'contact/">Contact</a></li>' +
     '<li><a href="' + root + 'free-ad/">Get a free sample ad</a></li>' +
+    '<li><a href="https://github.com/motionbyshiv/claude-skills" target="_blank" rel="noopener">Open-source Claude Skills</a></li>' +
     "</ul></nav>" +
     '<div class="footer-col"><h3>Good to know</h3><ul class="footer-facts">' +
     "<li>First delivery within 7 days &mdash; or your first month is free</li>" +
